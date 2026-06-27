@@ -1,6 +1,6 @@
 {
   "name": "wpgoldmine-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "mcpName": "io.github.Bishop81/wpgoldmine-mcp",
   "description": "MCP server for finding WordPress plugin opportunities — large, established plugins weakened by abandonment, low ratings, or poor support, i.e. plugins you could realistically replace. Powered by wpgoldmine.io.",
   "license": "MIT",

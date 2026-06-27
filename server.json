@@ -6,16 +6,23 @@
     "url": "https://github.com/Bishop81/wpgoldmine-mcp",
     "source": "github"
   },
-  "version": "0.1.0",
+  "version": "0.1.1",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "wpgoldmine-mcp",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "transport": {
         "type": "stdio"
       },
       "environmentVariables": [
+        {
+          "name": "WPGOLDMINE_API_KEY",
+          "description": "Optional WP Goldmine account token. Raises the result limit and unlocks extra fields.",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        },
         {
           "name": "WPGOLDMINE_API_BASE",
           "description": "Override the API base. Defaults to https://wpgoldmine.io.",

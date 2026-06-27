@@ -49,7 +49,21 @@ popular SEO plugins have the worst ratings?", "Give me the opportunity score for
 
 ## Config
 
+- `WPGOLDMINE_API_KEY` — optional. A WP Goldmine account API token (from your account settings) raises
+  the result limit and unlocks extra fields. Without it, the server uses the free, capped tier.
 - `WPGOLDMINE_API_BASE` — override the API base (default `https://wpgoldmine.io`).
+
+```jsonc
+{
+  "mcpServers": {
+    "wpgoldmine": {
+      "command": "npx",
+      "args": ["-y", "wpgoldmine-mcp"],
+      "env": { "WPGOLDMINE_API_KEY": "wpg_your_token_here" }
+    }
+  }
+}
+```
 
 ## License
 

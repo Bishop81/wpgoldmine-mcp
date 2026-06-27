@@ -68,6 +68,13 @@ server.registerTool(
         .max(100)
         .optional()
         .describe('Maximum rating on a 0-100 scale (lower = more dissatisfied users).'),
+      limit: z
+        .number()
+        .int()
+        .min(1)
+        .max(200)
+        .optional()
+        .describe('Max results. Requires WPGOLDMINE_API_KEY; the free tier is capped at 10.'),
     },
   },
   async (args) => {
