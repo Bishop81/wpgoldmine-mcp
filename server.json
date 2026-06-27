@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Bishop81/wpgoldmine-mcp",
+  "description": "Find WordPress/WooCommerce plugin opportunities: established plugins weakened by abandonment, low ratings, or poor support.",
+  "repository": {
+    "url": "https://github.com/Bishop81/wpgoldmine-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "wpgoldmine-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "WPGOLDMINE_API_BASE",
+          "description": "Override the API base. Defaults to https://wpgoldmine.io.",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}
